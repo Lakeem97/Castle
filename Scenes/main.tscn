@@ -1,0 +1,185 @@
+[gd_scene load_steps=15 format=3 uid="uid://bfo04ro2spxdy"]
+
+[ext_resource type="PackedScene" uid="uid://ckcwfgso6x702" path="res://Imported Assets/Dungeon/KayKit_DungeonRemastered_1.1_FREE/KayKit_DungeonRemastered_1.1_FREE/Assets/gltf/floor_dirt_large.gltf" id="1_lu7ty"]
+[ext_resource type="PackedScene" uid="uid://cpbpgblqkmwy" path="res://Scenes/character.tscn" id="2_xvip5"]
+[ext_resource type="PackedScene" uid="uid://c8h345etqus0w" path="res://Imported Assets/Dungeon/KayKit_DungeonRemastered_1.1_FREE/KayKit_DungeonRemastered_1.1_FREE/Assets/gltf/box_large.gltf" id="3_ulhx5"]
+[ext_resource type="PackedScene" uid="uid://d3houv5i3ttgv" path="res://Imported Assets/Dungeon/KayKit_DungeonRemastered_1.1_FREE/KayKit_DungeonRemastered_1.1_FREE/Assets/gltf/wall_doorway_Tsplit.gltf" id="4_m6udq"]
+[ext_resource type="PackedScene" uid="uid://dwwjo38dl4bcv" path="res://Imported Assets/Dungeon/KayKit_DungeonRemastered_1.1_FREE/KayKit_DungeonRemastered_1.1_FREE/Assets/gltf/wall.gltf" id="5_64unc"]
+[ext_resource type="PackedScene" uid="uid://5wbplr65dyjl" path="res://Imported Assets/Dungeon/KayKit_DungeonRemastered_1.1_FREE/KayKit_DungeonRemastered_1.1_FREE/Assets/gltf/wall_arched.gltf" id="6_n6d5s"]
+[ext_resource type="PackedScene" uid="uid://pnf10b6djbjy" path="res://Imported Assets/Dungeon/KayKit_DungeonRemastered_1.1_FREE/KayKit_DungeonRemastered_1.1_FREE/Assets/gltf/wall_archedwindow_open.gltf" id="7_03xg5"]
+[ext_resource type="PackedScene" uid="uid://evocxjbqy3id" path="res://Imported Assets/Dungeon/KayKit_DungeonRemastered_1.1_FREE/KayKit_DungeonRemastered_1.1_FREE/Assets/gltf/wall_corner_gated.gltf" id="9_07dep"]
+[ext_resource type="PackedScene" uid="uid://p070wucfuagu" path="res://Imported Assets/Dungeon/KayKit_DungeonRemastered_1.1_FREE/KayKit_DungeonRemastered_1.1_FREE/Assets/gltf/wall_archedwindow_gated.gltf" id="10_gocyt"]
+[ext_resource type="PackedScene" uid="uid://corcemyhycaoc" path="res://Imported Assets/Dungeon/KayKit_DungeonRemastered_1.1_FREE/KayKit_DungeonRemastered_1.1_FREE/Assets/gltf/banner_shield_blue.gltf" id="11_h7yga"]
+[ext_resource type="PackedScene" uid="uid://cp8dhud6ba7va" path="res://Imported Assets/Dungeon/KayKit_DungeonRemastered_1.1_FREE/KayKit_DungeonRemastered_1.1_FREE/Assets/gltf/wall_gated.gltf" id="11_s5qmj"]
+[ext_resource type="PackedScene" uid="uid://co6xoh3ckgbne" path="res://Imported Assets/Dungeon/KayKit_DungeonRemastered_1.1_FREE/KayKit_DungeonRemastered_1.1_FREE/Assets/gltf/banner_triple_blue.gltf" id="12_auvxa"]
+[ext_resource type="PackedScene" uid="uid://cufvqe11w07kp" path="res://Imported Assets/Dungeon/KayKit_DungeonRemastered_1.1_FREE/KayKit_DungeonRemastered_1.1_FREE/Assets/gltf/banner_patternA_blue.gltf" id="13_ifb10"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bb3n4"]
+albedo_color = Color(0.278431, 0.243137, 0, 1)
+
+[node name="floor_dirt_large2" instance=ExtResource("1_lu7ty")]
+
+[node name="floor_dirt_large" parent="." index="0"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -0.524536, 0, 0)
+surface_material_override/0 = SubResource("StandardMaterial3D_bb3n4")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." index="1"]
+transform = Transform3D(1, 0, 0, 0, 0.0868428, 0.996222, 0, -0.996222, 0.0868428, 0, 8.24654, 3.73641)
+
+[node name="Camera3D" type="Camera3D" parent="." index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.984753, 0.173958, 0, -0.173958, 0.984753, 0, 3.24654, 4.73641)
+
+[node name="Barbarian" parent="." index="3" instance=ExtResource("2_xvip5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.29479, 0, 6.60791)
+
+[node name="Wall Equipment" type="Node3D" parent="." index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="box_large2" parent="Wall Equipment" index="0" instance=ExtResource("3_ulhx5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.198161, 1.65882)
+
+[node name="wall_doorway_Tsplit3" parent="Wall Equipment" index="1" instance=ExtResource("4_m6udq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0, 10.9897)
+
+[node name="wall2" parent="Wall Equipment" index="2" instance=ExtResource("5_64unc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.806, 0, 10.8013)
+
+[node name="wall_arched2" parent="Wall Equipment" index="3" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 17.9555, 0, 7.30165)
+
+[node name="wall_archedwindow_open2" parent="Wall Equipment" index="4" instance=ExtResource("7_03xg5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.07316, 0, 11.0783)
+
+[node name="wall_archedwindow_open3" parent="Wall Equipment" index="5" instance=ExtResource("7_03xg5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85249, 0, 10.8792)
+
+[node name="wall3" parent="Wall Equipment" index="6" instance=ExtResource("5_64unc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.806, 0, 10.8013)
+
+[node name="wall4" parent="Wall Equipment" index="7" instance=ExtResource("5_64unc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.994, 0, 11.1013)
+
+[node name="wall5" parent="Wall Equipment" index="8" instance=ExtResource("5_64unc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.994, 0, 11.1013)
+
+[node name="wall_corner_gated2" parent="Wall Equipment" index="9" instance=ExtResource("9_07dep")]
+transform = Transform3D(-5.96046e-08, 0, -1, 0, 1, 0, 1, 0, -5.96046e-08, 18, 0, 11.1)
+
+[node name="wall_arched3" parent="Wall Equipment" index="10" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 17.9555, 0, 3.30165)
+
+[node name="wall_arched4" parent="Wall Equipment" index="11" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 17.9555, 0, -0.698351)
+
+[node name="wall_archedwindow_gated2" parent="Wall Equipment" index="12" instance=ExtResource("10_gocyt")]
+transform = Transform3D(-0.0520048, 0, 0.998647, 0, 1, 0, -0.998647, 0, -0.0520048, 17.8171, 0, -4.74709)
+
+[node name="wall_arched5" parent="Wall Equipment" index="13" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 17.7555, 0, -8.69835)
+
+[node name="wall_arched6" parent="Wall Equipment" index="14" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 17.7555, 0, -12.6984)
+
+[node name="wall_arched7" parent="Wall Equipment" index="15" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 17.7555, 0, -16.6984)
+
+[node name="wall_arched8" parent="Wall Equipment" index="16" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 17.7555, 0, -20.6984)
+
+[node name="wall_corner_gated3" parent="Wall Equipment" index="17" instance=ExtResource("9_07dep")]
+transform = Transform3D(1, 0, -1.58933e-08, 0, 1, 0, 1.58933e-08, 0, 1, 17.7, 0, -24.7)
+
+[node name="wall_gated2" parent="Wall Equipment" index="18" instance=ExtResource("11_s5qmj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.8024, 0, -24.7131)
+
+[node name="wall_gated3" parent="Wall Equipment" index="19" instance=ExtResource("11_s5qmj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.80242, 0, -24.7131)
+
+[node name="wall_gated4" parent="Wall Equipment" index="20" instance=ExtResource("11_s5qmj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.80242, 0, -24.7131)
+
+[node name="wall_gated5" parent="Wall Equipment" index="21" instance=ExtResource("11_s5qmj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.80242, 0, -24.7131)
+
+[node name="wall_gated6" parent="Wall Equipment" index="22" instance=ExtResource("11_s5qmj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.21477, 0, -24.7131)
+
+[node name="wall_gated7" parent="Wall Equipment" index="23" instance=ExtResource("11_s5qmj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.12918, 0, -24.7131)
+
+[node name="wall_gated8" parent="Wall Equipment" index="24" instance=ExtResource("11_s5qmj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.0068, 0, -24.7131)
+
+[node name="wall_gated9" parent="Wall Equipment" index="25" instance=ExtResource("11_s5qmj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.0044, 0, -24.7131)
+
+[node name="wall_corner_gated4" parent="Wall Equipment" index="26" instance=ExtResource("9_07dep")]
+transform = Transform3D(0.00630061, 0, 0.99998, 0, 1, 0, -0.99998, 0, 0.00630061, -18.0778, 0, -24.7)
+
+[node name="wall_arched9" parent="Wall Equipment" index="27" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -18.1101, 0, -20.6491)
+
+[node name="wall_arched10" parent="Wall Equipment" index="28" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -18.1101, 0, -16.8214)
+
+[node name="wall_arched11" parent="Wall Equipment" index="29" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -18.1101, 0, -12.8138)
+
+[node name="wall_arched12" parent="Wall Equipment" index="30" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -18.1101, 0, -8.79212)
+
+[node name="wall_archedwindow_gated3" parent="Wall Equipment" index="31" instance=ExtResource("10_gocyt")]
+transform = Transform3D(-0.0113095, 0, 0.999936, 0, 1, 0, -0.999936, 0, -0.0113095, -18.0774, 0, -4.74709)
+
+[node name="wall_arched13" parent="Wall Equipment" index="32" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -18.1101, 0, -0.792119)
+
+[node name="wall_arched14" parent="Wall Equipment" index="33" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -18.1101, 0, 3.20788)
+
+[node name="wall_arched15" parent="Wall Equipment" index="34" instance=ExtResource("6_n6d5s")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -18.1101, 0, 7.20788)
+
+[node name="wall_corner_gated5" parent="Wall Equipment" index="35" instance=ExtResource("9_07dep")]
+transform = Transform3D(-1, 0, 1.19209e-07, 0, 1, 0, -1.19209e-07, 0, -1, -17.8, 0, 10.8)
+
+[node name="Banners" type="Node3D" parent="." index="5"]
+
+[node name="banner_shield_blue2" parent="Banners" index="0" instance=ExtResource("11_h7yga")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.96914, 0, 18.8562)
+
+[node name="banner_shield_blue3" parent="Banners" index="1" instance=ExtResource("11_h7yga")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.03086, 0, 18.6423)
+
+[node name="banner_triple_blue2" parent="Banners" index="2" instance=ExtResource("12_auvxa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.332448, -0.360644, 1.04308)
+
+[node name="banner_patternA_blue2" parent="Banners" index="3" instance=ExtResource("13_ifb10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.5963, -0.208925, -17.8611)
+
+[node name="banner_patternA_blue3" parent="Banners" index="4" instance=ExtResource("13_ifb10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.4, -0.208925, -17.8611)
+
+[node name="banner_patternA_blue4" parent="Banners" index="5" instance=ExtResource("13_ifb10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.0591, -0.208925, -17.8611)
+
+[node name="banner_patternA_blue5" parent="Banners" index="6" instance=ExtResource("13_ifb10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.33089, -0.208925, -17.8611)
+
+[node name="banner_patternA_blue6" parent="Banners" index="7" instance=ExtResource("13_ifb10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.24979, -0.208925, -17.8611)
+
+[node name="banner_patternA_blue7" parent="Banners" index="8" instance=ExtResource("13_ifb10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.52331, -0.208925, -17.8611)
+
+[node name="banner_patternA_blue8" parent="Banners" index="9" instance=ExtResource("13_ifb10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.77669, -0.208925, -17.8611)
+
+[node name="banner_patternA_blue9" parent="Banners" index="10" instance=ExtResource("13_ifb10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.5556, -0.208925, -17.8611)
+
+[node name="banner_patternA_blue10" parent="Banners" index="11" instance=ExtResource("13_ifb10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.6358, -0.208925, -17.8611)
+
+[node name="banner_patternA_blue11" parent="Banners" index="12" instance=ExtResource("13_ifb10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.8757, -0.208925, -17.8611)
